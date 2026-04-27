@@ -1,0 +1,44 @@
+#outputArea{
+    border: 2px solid black;
+    width: 100%;
+    max-width: 950px;
+    height: 600px;
+    border-radius: 10px;
+    box-shadow: 2px 2px 4px red;
+}
+
+#inputArea{
+    border: 2px solid black;
+    width: 98%;
+    max-width: 950px;
+    height: 596px;
+    background-color: transparent;
+    border-radius: 10px;
+    box-shadow: 2px 2px 4px red;
+}
+
+#sub-main{
+    display: flex;
+    gap: 10px;
+}
+h2{
+    color: black;
+    text-shadow: 2px 2px 4px red;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;   
+}
+
+#main{
+    background-image: linear-gradient(lightblue,skyblue,lightblue);
+    border-radius: 15px;
+    padding: 15px;
+}
+
+button{
+    padding: 10px;
+    width: 100%;
+    background-color: black;
+    border: 1px solid blue;
+    border-radius: 10px;
+    color: lightblue;
+    box-shadow: 2px 2px 4px red;
+}
